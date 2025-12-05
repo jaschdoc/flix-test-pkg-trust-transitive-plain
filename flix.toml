@@ -6,4 +6,4 @@ flix        = "0.67.1"
 authors     = ["John Doe <john@example.com>"]
 
 [dependencies]
-"github:flix/test-pkg-trust-plain" = { version = "0.1.0", security = "plain" }
+"github:flix/test-pkg-trust-plain" = { version = "0.1.1", security = "plain" }
